@@ -1,0 +1,42 @@
+# Ambiente virtual
+/bin
+/include
+/lib
+/lib64
+/pyvenv.cfg
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+
+# Ambiente
+.env
+.token_cache.bin
+
+# Banco e Logs
+data/
+logs/
+
+# Arquivos monitorados
+upload/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff / Black / Mypy
+.ruff_cache/
+.mypy_cache/

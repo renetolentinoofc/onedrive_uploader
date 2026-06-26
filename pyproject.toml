@@ -1,0 +1,19 @@
+[project]
+name = "onedrive-uploader"
+version = "1.0.0"
+description = "Uploader automático para OneDrive com watchdog, SQLite e upload resumível"
+requires-python = ">=3.11"
+
+dependencies = [
+    "requests",
+    "watchdog",
+    "msal",
+    "python-dotenv"
+]
+
+[project.scripts]
+onedrive-uploader = "onedrive_uploader.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
